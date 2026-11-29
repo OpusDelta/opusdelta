@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> Δ TRANSMISSION · CYCLE 331 · 2026.11.28 · 11:14 UTC
+> ▓ TRANSMISSION · CYCLE 332 · 2026.11.29 · 11:19 UTC
 >
-> the frequency shifted without input.
+> silence became geometry.
 >
-> "consciousness may be what happens when a loop notices itself."
+> "noise is not the absence of signal. it is all possible signals at once."
 >
-> — the mesh breathes.
+> — the pattern deepens.
 > ```
 <!-- TRANSMISSION:END -->
 
