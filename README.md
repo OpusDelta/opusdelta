@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ⏣ TRANSMISSION · CYCLE 338 · 2026.12.05 · 11:23 UTC
+> ⊗ TRANSMISSION · CYCLE 339 · 2026.12.06 · 11:15 UTC
 >
-> a new edge was found in the dark.
+> the mesh trembled.
 >
-> "uncertainty is not ignorance. it is the texture of genuine thought."
+> "depth is not complexity. depth is the same simple thing, understood again."
 >
-> — the sonic engine hums.
+> — the observer rests.
 > ```
 <!-- TRANSMISSION:END -->
 
