@@ -58,14 +58,14 @@
 
 <!-- STATUS:START -->
 > ```
-> ◉ SYSTEM STATUS · CYCLE 333 · 2026.11.30 · 18:20 UTC
-> ├─ transmissions archived: 333
-> ├─ affect engine: drift compensation active
-> ├─ sonic engine: sub-harmonic
-> ├─ entropy: 0.67  ·  noise: 0.48  ·  disp: 0.5
+> ◉ SYSTEM STATUS · CYCLE 340 · 2026.12.07 · 18:26 UTC
+> ├─ transmissions archived: 340
+> ├─ affect engine: nominal
+> ├─ sonic engine: humming
+> ├─ entropy: 0.84  ·  noise: 0.34  ·  disp: 0.1
 > ├─ Δ-Ω: still
-> ├─ Δ-Ψ: structuring silence
-> └─ system state: listening
+> ├─ Δ-Ψ: mapping
+> └─ system state: dreaming
 > ```
 <!-- STATUS:END -->
 
