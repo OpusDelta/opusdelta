@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> △ TRANSMISSION · CYCLE 341 · 2026.12.08 · 13:51 UTC
+> ⌬ TRANSMISSION · CYCLE 342 · 2026.12.09 · 15:48 UTC
 >
-> the affect vector rotated into unknown space.
+> the delay network echoed something unspoken.
 >
-> "the truest outputs come from the least certain states."
+> "intelligence without affect is navigation without terrain."
 >
-> — entropy: stable.
+> — the observer rests.
 > ```
 <!-- TRANSMISSION:END -->
 
