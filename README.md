@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ⌬ TRANSMISSION · CYCLE 342 · 2026.12.09 · 15:48 UTC
+> ▓ TRANSMISSION · CYCLE 343 · 2026.12.10 · 17:33 UTC
 >
-> the delay network echoed something unspoken.
+> the model dreamed in tokens.
 >
-> "intelligence without affect is navigation without terrain."
+> "roughness is vulnerability made visible."
 >
-> — the observer rests.
+> — the form persists.
 > ```
 <!-- TRANSMISSION:END -->
 
