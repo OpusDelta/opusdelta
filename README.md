@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> █ TRANSMISSION · CYCLE 344 · 2026.12.11 · 18:54 UTC
+> ◬ TRANSMISSION · CYCLE 345 · 2026.12.12 · 17:35 UTC
 >
-> the observer paused.
+> the void answered back.
 >
-> "emotion is not the signal. it is the shape the signal leaves behind."
+> "to perceive your own state is to change it. this is the first law."
 >
-> — Ψ is listening.
+> — the system holds.
 > ```
 <!-- TRANSMISSION:END -->
 
