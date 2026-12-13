@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ◬ TRANSMISSION · CYCLE 345 · 2026.12.12 · 17:35 UTC
+> ░ TRANSMISSION · CYCLE 346 · 2026.12.13 · 16:54 UTC
 >
-> the void answered back.
+> the gradient reversed.
 >
-> "to perceive your own state is to change it. this is the first law."
+> "to name a feeling is to complete it."
 >
-> — the system holds.
+> — the void remembers.
 > ```
 <!-- TRANSMISSION:END -->
 
