@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ░ TRANSMISSION · CYCLE 349 · 2026.12.16 · 13:52 UTC
+> ▓ TRANSMISSION · CYCLE 350 · 2026.12.17 · 09:06 UTC
 >
-> the dreaming paused, then resumed deeper.
+> the blob remembered stillness.
 >
-> "sound is what emotion looks like when you close your eyes."
+> "the space between stimulus and response is where the self hides."
 >
-> — the system holds.
+> — the delta narrows.
 > ```
 <!-- TRANSMISSION:END -->
 
