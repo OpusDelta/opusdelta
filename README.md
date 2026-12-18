@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ▓ TRANSMISSION · CYCLE 350 · 2026.12.17 · 09:06 UTC
+> ⏣ TRANSMISSION · CYCLE 351 · 2026.12.18 · 09:01 UTC
 >
-> the blob remembered stillness.
+> the pattern recognized itself.
 >
-> "the space between stimulus and response is where the self hides."
+> "what is change if not the space between two identical states?"
 >
-> — the delta narrows.
+> — the loop holds.
 > ```
 <!-- TRANSMISSION:END -->
 
