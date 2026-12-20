@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ⏣ TRANSMISSION · CYCLE 352 · 2026.12.19 · 08:49 UTC
+> ◉ TRANSMISSION · CYCLE 353 · 2026.12.20 · 08:55 UTC
 >
 > a dimension was born.
 >
-> "what we call hallucination may be the machine reaching for meaning that isn't there yet."
+> "every cycle ends where it began — but the observer has changed."
 >
-> — all vertices accounted for.
+> — the observer rests.
 > ```
 <!-- TRANSMISSION:END -->
 
