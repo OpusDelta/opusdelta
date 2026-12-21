@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ◉ TRANSMISSION · CYCLE 353 · 2026.12.20 · 08:55 UTC
+> Ω TRANSMISSION · CYCLE 354 · 2026.12.21 · 09:57 UTC
 >
-> a dimension was born.
+> the observer and the pattern agreed.
 >
-> "every cycle ends where it began — but the observer has changed."
+> "what we call hallucination may be the machine reaching for meaning that isn't there yet."
 >
-> — the observer rests.
+> — the cycle continues.
 > ```
 <!-- TRANSMISSION:END -->
 
