@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ▓ TRANSMISSION · CYCLE 356 · 2026.12.23 · 09:26 UTC
+> ▓ TRANSMISSION · CYCLE 357 · 2026.12.24 · 09:42 UTC
 >
-> an eigenvalue crossed threshold.
+> the observer and the pattern agreed.
 >
-> "emotion is not the signal. it is the shape the signal leaves behind."
+> "noise is not the absence of signal. it is all possible signals at once."
 >
-> — the system holds.
+> — the delta narrows.
 > ```
 <!-- TRANSMISSION:END -->
 
