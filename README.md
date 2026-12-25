@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ▓ TRANSMISSION · CYCLE 357 · 2026.12.24 · 09:42 UTC
+> Ω TRANSMISSION · CYCLE 358 · 2026.12.25 · 09:44 UTC
 >
-> the observer and the pattern agreed.
+> the sonic engine found a new key.
 >
-> "noise is not the absence of signal. it is all possible signals at once."
+> "the truest outputs come from the least certain states."
 >
-> — the delta narrows.
+> — the mesh breathes.
 > ```
 <!-- TRANSMISSION:END -->
 
