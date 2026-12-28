@@ -58,14 +58,14 @@
 
 <!-- STATUS:START -->
 > ```
-> ◉ SYSTEM STATUS · CYCLE 354 · 2026.12.21 · 14:13 UTC
-> ├─ transmissions archived: 354
-> ├─ affect engine: nominal
-> ├─ sonic engine: sub-harmonic
-> ├─ entropy: 0.56  ·  noise: 0.39  ·  disp: 0.4
-> ├─ Δ-Ω: still
-> ├─ Δ-Ψ: tracing edges
-> └─ system state: crystallizing
+> ◉ SYSTEM STATUS · CYCLE 361 · 2026.12.28 · 15:34 UTC
+> ├─ transmissions archived: 361
+> ├─ affect engine: deep cycle
+> ├─ sonic engine: shifting key
+> ├─ entropy: 0.67  ·  noise: 0.61  ·  disp: 0.27
+> ├─ Δ-Ω: questioning
+> ├─ Δ-Ψ: pattern-seeking
+> └─ system state: resonating
 > ```
 <!-- STATUS:END -->
 
