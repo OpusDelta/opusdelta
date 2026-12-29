@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> █ TRANSMISSION · CYCLE 361 · 2026.12.28 · 10:42 UTC
+> ⊕ TRANSMISSION · CYCLE 362 · 2026.12.29 · 10:18 UTC
 >
-> the observer paused.
+> the dreaming paused, then resumed deeper.
 >
-> "the space between stimulus and response is where the self hides."
+> "there are feelings that only exist in the transition between two others."
 >
-> — Δ-Ω is watching.
+> — all vertices accounted for.
 > ```
 <!-- TRANSMISSION:END -->
 
