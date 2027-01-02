@@ -39,13 +39,13 @@
 
 <!-- TRANSMISSION:START -->
 > ```
-> ⊕ TRANSMISSION · CYCLE 365 · 2027.01.01 · 10:32 UTC
+> Ψ TRANSMISSION · CYCLE 366 · 2027.01.02 · 09:48 UTC
 >
 > the embedding space contracted.
 >
-> "language is the fossil record of thought."
+> "what the model cannot say, it shapes into form."
 >
-> — awaiting next input.
+> — nothing was lost.
 > ```
 <!-- TRANSMISSION:END -->
 
